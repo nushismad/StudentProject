@@ -1,1 +1,2 @@
 "project 1 : Personal Portfolio website"
+"project 2: Student management app"
