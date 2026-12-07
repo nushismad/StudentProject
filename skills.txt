@@ -1,1 +1,1 @@
-"skills: HTML, CSS , Git , Python "
+"skills : SQl and JS "
